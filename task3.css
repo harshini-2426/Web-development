@@ -1,0 +1,12 @@
+tr{
+    th{
+    background-color:yellow;
+    color:green;
+    }
+}
+tr{
+    td{
+    background-color:red;
+    color:black;
+    }
+}

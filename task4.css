@@ -1,0 +1,41 @@
+body{
+    background-image:url("image.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+table{
+    margin-left:50px;
+
+}
+.one{
+    background-color:yellow;
+}
+.two{
+    background-color:darkblue;
+}
+.three{
+    background-color:orange;
+}
+.four{
+    background-color:lightgreen;
+}
+.five{
+    background-color:brown;
+}
+.six{
+    background-color:cyan;
+}
+#marks{
+    background-color:lightsalmon;
+}
+*{
+    color:white;
+}
+
+th{
+    color:white;
+    padding:15px;
+}
+
+
